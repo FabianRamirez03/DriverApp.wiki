@@ -1,0 +1,4 @@
+# Descripción del problema     
+Se desarrolló una aplicación móvil diseñada para todo aquel estudiante que cuente con un vehículo propio y quiera      
+ayudar a desplazarse de una manera sencilla a los estudiantes del tecnológico que no cuenten con esta herramienta. Gracias     a esta aplicación, los estudiantes se podrán organizar de tal forma que, aquel estudiante que cuente con un automóvil encuentre a otro estudiante que no lo posea y compartan destino, para así aprovechar la nueva tendencia del carpooling.    
+ De esta man era se reducirán los tiempos de viaje entre estudiantes y además, mitigará un poco la problemática a     nivel nacional debido a la enorme cantidad de vehículos en las carreteras.
