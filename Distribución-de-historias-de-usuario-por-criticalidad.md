@@ -1,1 +1,1 @@
-![criticalidad](https://user-images.githubusercontent.com/38987714/48985750-e1fb3280-f0d0-11e8-8ab6-e4660c477c09.PNG)
+![criticalidaddriver](https://user-images.githubusercontent.com/38987714/48985806-a90f8d80-f0d1-11e8-9b5c-8fb08c30d1c4.PNG)
